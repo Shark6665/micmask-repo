@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "name": "amane-local",
+  "base": [
+    { "name": "hubert_dyn8.onnx", "url": "base/hubert_dyn8.onnx" },
+    { "name": "rmvpe_q8.onnx", "url": "base/rmvpe_q8.onnx" }
+  ],
+  "models": [
+    {
+      "id": "amane-200e",
+      "name": "Amane 200e",
+      "sr": 40000,
+      "files": [
+        { "name": "amane_200e.pth", "url": "models/amane/amane_200e.pth" },
+        { "name": "amane.index", "url": "models/amane/amane.index" }
+      ]
+    }
+  ]
+}
